@@ -90,9 +90,9 @@ async def ranking(
     all_statuses = [s.value for s in ProjectStatus]
     results = query.order_by(MatchResult.score.desc()).limit(top).all()
     return templates.TemplateResponse(
+        request,
         "ranking.html",
         {
-            "request": request,
             "results": results,
             "top": top,
             "include_old": include_old,
@@ -119,8 +119,9 @@ async def project_detail(
         .first()
     )
     return templates.TemplateResponse(
+        request,
         "project.html",
-        {"request": request, "project": project, "match": match},
+        {"project": project, "match": match},
     )
 
 
