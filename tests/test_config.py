@@ -1,7 +1,6 @@
 """Tests für src/config — Settings-Verhalten."""
 
 import pytest
-from pydantic_settings import SettingsError
 
 from src.config import Settings
 
