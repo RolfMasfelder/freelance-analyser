@@ -28,8 +28,14 @@ class TestSettingsInstantiation:
         assert s.imap_ssl is True
 
     def test_defaults_for_optional_fields(self, monkeypatch):
-        for var in ("DATABASE_URL", "IMAP_HOST", "IMAP_USER", "IMAP_PASSWORD",
-                    "IMAP_PORT", "IMAP_SSL"):
+        for var in (
+            "DATABASE_URL",
+            "IMAP_HOST",
+            "IMAP_USER",
+            "IMAP_PASSWORD",
+            "IMAP_PORT",
+            "IMAP_SSL",
+        ):
             monkeypatch.delenv(var, raising=False)
         monkeypatch.setenv("DATABASE_URL", "sqlite:///test.db")
         monkeypatch.setenv("IMAP_HOST", "h")
