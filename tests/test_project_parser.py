@@ -9,7 +9,7 @@ from src.project_parser import (
     _detect_language,
 )
 
-SAMPLE_HTML = Path("data/projects/sample_2977008.html")
+SAMPLE_HTML = Path("tests/fixtures/sample_project.html")
 
 
 class TestParseProjectHtmlUnit:

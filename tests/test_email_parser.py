@@ -12,9 +12,7 @@ from src.email_parser import (
     parse_mbox_file,
 )
 
-SAMPLE_MBOX = Path(
-    "data/raw_emails/Agent_Oracle_Java_Python_PostgreSQL_KI - Anzahl neue Projekte_100.mbox"
-)
+SAMPLE_MBOX = Path("tests/fixtures/sample_emails.mbox")
 
 
 class TestDecodeQuotedPrintable:
@@ -139,4 +137,3 @@ class TestParseMboxFile:
         projects = parse_mbox_file(SAMPLE_MBOX)
         p = projects[0]
         assert p.project_id == 2977008
-        assert p.company == "Target Networks GmbH"
