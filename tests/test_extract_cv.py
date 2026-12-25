@@ -125,9 +125,7 @@ class TestValidateCvYaml:
 
 class TestExtractTextFromOdt:
     def test_reads_real_odt(self):
-        odt_path = Path("data/rma-Lebenslauf-2026.odt")
-        if not odt_path.exists():
-            pytest.skip("ODT-Datei nicht vorhanden")
+        odt_path = Path("tests/fixtures/lebenslauf.odt")
         text = extract_text_from_odt(odt_path)
-        assert len(text) > 1000
+        assert len(text) > 200
         assert "Masfelder" in text

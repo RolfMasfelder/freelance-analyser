@@ -1,0 +1,32 @@
+name: "Rolf Masfelder"
+title: "Senior Software-Entwickler"
+experience_years: 10
+skills:
+  - Python
+  - Java
+  - Docker
+skills_secondary:
+  - FastAPI
+  - React
+preferred_locations:
+  - München
+  - Remote
+preferred_remote: "80%"
+preferred_contract_types:
+  - Freiberuflich
+exclude_skills:
+  - SAP
+exclude_industries:
+  - Pharma
+min_duration_months: 3
+keywords:
+  - backend
+  - cloud
+experience:
+  - role: "Entwickler"
+    project: "API-Plattform"
+    company: "Firma X"
+    period: "2021–2023"
+    description: "REST-API-Entwicklung mit Python."
+    skills:
+      - Python

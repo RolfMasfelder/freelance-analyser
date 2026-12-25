@@ -140,12 +140,10 @@ class TestLoadCV:
         assert cv.experience == []
 
     def test_real_cv_file(self):
-        """Integration: Echte CV-Datei laden."""
+        """Integration: CV-Datei laden."""
         from pathlib import Path
 
-        cv_path = Path("data/cv.yaml")
-        if not cv_path.exists():
-            pytest.skip("data/cv.yaml nicht vorhanden")
+        cv_path = Path("tests/fixtures/cv.yaml")
         cv = load_cv(cv_path)
         assert cv.name != ""
         assert len(cv.skills) > 0
