@@ -135,7 +135,7 @@ pytest-asyncio==1.5.0
     # via -r requirements.in
 pytest-cov==7.1.0
     # via -r requirements.in
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   -r requirements.in
     #   pydantic-settings
